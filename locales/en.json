@@ -4,8 +4,8 @@
       "title": "About",
       "type": "text",
       "value": [
-        "I'm Clovis, a senior software engineer who craft products and make nice things to automate process. I'm curious of all technologies related to web, mobile and data, user interaction and experience.",
-        "Apart from hi-tech field, I like running, swimming, hiking, and traveling. During my master study, I have had one year exchange experience in China, which finally interests me to explore more in the culture and learn Chinese."
+        "I'm Clovis, a product engineer in Paris. Since 2016 I have worked at Numberly, where I own the authentication domain, design architecture, define quality processes and manage a team. Outside work I build developer tools: I wrote geirs, an open-source OpenAPI client generator in Rust, and I am working on Astr, a connected knowledge tool for humans and agents.",
+        "Outside tech, I like running, swimming, hiking and travelling. During my master's I spent a year on exchange in China, which got me interested in the culture and in learning Chinese."
       ]
     },
     {
@@ -13,11 +13,11 @@
       "type": "table",
       "value": [
         {
-          "header": "Langages",
+          "header": "Languages",
           "rows": [
             "Python",
-            "Golang",
-            "Typescript",
+            "Go",
+            "TypeScript",
             "Rust"
           ]
         },
@@ -77,10 +77,10 @@
           "class": "content",
           "description": "Built a suite of apps to drive operational excellence and performance in omnichannel campaigns.",
           "details": [
-            "Worked on solutions using Python, Golang, Vue, SQL, Kafka",
-            "Defined and developed quality processes according to the growth of the team's organization",
-            "Manage authentication domain accountability, collabor with clients to integrate their system",
-            "Collaborate, deliver and communicate architecture solutions"
+            "Work on solutions using Python, Go, Vue, SQL and Kafka",
+            "Define and develop quality processes as the team's organization grows",
+            "Own the authentication domain and work with clients to integrate their systems",
+            "Design, deliver and communicate architecture solutions"
           ]
         },
         {
@@ -97,7 +97,27 @@
           "suffix": "Backend Developer Intern",
           "extra": "April 2014 - August 2014 | Lille, France",
           "class": "content",
-          "description": "Support dev team on the main application written in Ruby on Rail. Gather a large inventory of hotels through multiple providers and provide an interface in AngularJS to interact with the inventory."
+          "description": "Support dev team on the main application written in Ruby on Rails. Gather a large inventory of hotels through multiple providers and provide an interface in AngularJS to interact with the inventory."
+        }
+      ]
+    },
+    {
+      "title": "Projects",
+      "type": "block",
+      "value": [
+        {
+          "title": "geirs",
+          "url": "https://github.com/geirs-dev/geirs",
+          "suffix": "Open-source developer tool",
+          "class": "strong",
+          "description": "Open-source OpenAPI 3.0/3.1 client generator written in Rust. Writes typed models and clients for seven languages as plain source code with no runtime dependency. Output is deterministic and passes each language's strictest linters."
+        },
+        {
+          "title": "Astr",
+          "url": "https://github.com/astrhq",
+          "suffix": "Knowledge tool",
+          "class": "strong",
+          "description": "Connected knowledge for humans and agents. In progress."
         }
       ]
     },
@@ -120,31 +140,6 @@
       ]
     },
     {
-      "title": "Projects",
-      "type": "block",
-      "class": "print-hide",
-      "value": [
-        {
-          "title": "Narset",
-          "suffix": "Web application",
-          "class": "strong",
-          "description": "Solution to handle company documentation, organization and ensure a high quality by detecting outdated documents, provide a rich and intuitive editor developed with Vue, Websocket, gRPC."
-        },
-        {
-          "title": "Ore",
-          "suffix": "Mobile application",
-          "class": "strong",
-          "description": "Small utility application that allows to record tasks to be performed regularly and encourages the user to maintain their achievements via a gamified interface built with Flutter."
-        },
-        {
-          "title": "Hexatyla",
-          "suffix": "Linux strategy game",
-          "class": "strong",
-          "description": "Strategy game built by a small team as part of the end of our bachelor's degree completed in three months using a 3D engine and developed in C++. We were highly congratulated for the work made."
-        }
-      ]
-    },
-    {
       "title": "Languages",
       "type": "block",
       "value": [
@@ -158,7 +153,7 @@
         },
         {
           "title": "Chinese",
-          "extra": "intermediate, lived a year in Beijing"
+          "extra": "Intermediate, lived a year in Beijing"
         }
       ]
     },
@@ -193,7 +188,7 @@
         },
         {
           "title": "Software Architecture: the Hard Parts",
-          "extra": "by Neal Ford, Mark Richars, Zhamak Dehghani"
+          "extra": "by Neal Ford, Mark Richards, Pramod Sadalage, Zhamak Dehghani"
         },
         {
           "title": "100 Things Every Designer Needs to Know About People",
@@ -201,7 +196,7 @@
         },
         {
           "title": "The Phoenix Project",
-          "extra": "by Gene Kim, Kevin Behr George Spafford"
+          "extra": "by Gene Kim, Kevin Behr, George Spafford"
         }
       ]
     }
