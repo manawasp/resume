@@ -7,52 +7,69 @@ const props = withDefaults(defineProps<Props>(), {})
 </script>
 
 <template>
-  <div style="display:block">
-    <div v-for="(col, key) in props.value" :key="key" class="table">
-      <ul>
-        <div style="margin:0 30px 40px 0">
-          <li>
-            {{ col.header }}
-          </li>
+  <div class="tiles">
+    <dl v-for="(col, key) in props.value" :key="key" class="tile">
+      <dt>{{ col.header }}</dt>
+      <dd>
+        <ul>
           <li v-for="(row, j) in col.rows" :key="j">
             {{ row }}
           </li>
-        </div>
-      </ul>
-    </div>
+        </ul>
+      </dd>
+    </dl>
   </div>
 </template>
 
-<style lang="scss" scoped>
-.table {
-  width: 33%;
-  display: inline-block;
+<style>
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: var(--gap);
 }
 
-.table ul {
-  padding: 0;
-  margin: 0;
+.tile {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  padding: 1rem;
+  background: var(--ground);
+  border-radius: calc(var(--radius) - 2px);
 }
 
-ul.table li {
-  font-size: .975rem;
+.tile ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
 }
 
-// Mobile
-@media only screen and (max-width: 720px) {
-  #app {
-    padding: 2rem 1.5rem 1.5rem 1.5rem;
+@media (max-width: 900px) {
+  .tiles {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 360px) {
+  .tiles {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media print {
+  .tiles {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 0 10pt;
   }
 
-  .table {
-    width: 50%;
+  .tile {
+    gap: 3pt;
+    padding: 0;
+    border-radius: 0;
+    break-inside: avoid;
   }
-}
 
-// Small mobile
-@media only screen and (max-width: 420px) {
-  .table {
-    width: 100%;
+  .tile ul {
+    gap: 0;
   }
 }
 </style>

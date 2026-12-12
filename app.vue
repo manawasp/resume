@@ -5,7 +5,7 @@ useHead({
     { rel: 'icon', type: 'image/x-icon', href: '/favicon.ico' },
   ],
   meta: [
-    { name: 'description', content: 'Clovis Kyndt, software developer, resume' },
+    { name: 'description', content: 'Clovis Kyndt, product engineer in Paris. Resume.' },
   ],
 })
 </script>
@@ -16,229 +16,227 @@ useHead({
   </NuxtLayout>
 </template>
 
-<style lang="scss">
+<style>
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 500 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url('/fonts/bricolage-grotesque-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  font-style: normal;
+  font-weight: 500 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url('/fonts/bricolage-grotesque-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Instrument Sans';
+  font-style: normal;
+  font-weight: 400 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url('/fonts/instrument-sans-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Instrument Sans';
+  font-style: normal;
+  font-weight: 400 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url('/fonts/instrument-sans-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/ibm-plex-mono-400-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/ibm-plex-mono-400-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('/fonts/ibm-plex-mono-500-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('/fonts/ibm-plex-mono-500-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
 :root {
-  --body-bg: #F6F8FC;
-  --app-bg: #fff;
-  --h2-border-color: #5a89de;
-  --text-color: #0a2540;
-  --text-secondary-color: #888;
-  --font-family: 'Source Sans Pro', "Helvetica Neue", Helvetica, Arial, 'Noto Sans SC', sans-serif;
-  --hover-color: #6574ff;
+  color-scheme: light;
+  --ground: #e9e7e2;
+  --panel: #f8f7f4;
+  --ink: #16181b;
+  --muted: #5d6167;
+  --rule: #d3d0c9;
+  --accent: #cf3f1c;
+  --pill: #ff6a45;
+  --feature-left: #ec5229;
+  --feature-right: #2f55d4;
+  --font-display: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Instrument Sans", "Helvetica Neue", Arial, sans-serif;
+  --font-label: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  --gap: 0.375rem;
+  --space: 1.25rem;
+  --radius: 0.5rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --ground: #0b0c0d;
+    --panel: #151719;
+    --ink: #eeeeea;
+    --muted: #9a9ea4;
+    --rule: #2a2d31;
+    --accent: #ff6a45;
+    --feature-left: #ff6a45;
+    --feature-right: #86a2ff;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
 }
 
 body {
   margin: 0;
-  padding: 0;
-  height: 100%;
-  width: 100%;
-  font-family: 'Source Sans Pro', "Helvetica Neue", Helvetica, Arial, 'Noto Sans SC', sans-serif;
-  color: var(--text-color);
-  background: var(--body-bg);
-  font-size: 17px;
+  background: var(--ground);
+  color: var(--ink);
+  font: 400 1rem/1.55 var(--font-body);
 }
 
+p,
 h1,
 h2,
-h3 {
-  color: var(--text-color);
-  font-weight: bold;
-  font-family: 'Source Sans Pro', "Helvetica Neue", Helvetica, Arial, 'Noto Sans SC', sans-serif;
-}
-
-h1 {
-  margin-top: 0;
-}
-
-h2 {
-  font-size: 20px;
-  margin: 3rem 0 2.5rem;
-  border-bottom: 2px solid var(--h2-border-color);
-  display: inline-block;
-}
-
-h3 {
-  font-size: 17px;
-  font-weight: normal;
-}
-
-.subtitle {
-  font-weight: normal;
-  font-size: 1.2rem;
-}
-
-.content {
-  line-height: 1.5;
-}
-
-footer {
-  margin-top: 2rem;
-  text-align: center;
-  margin-bottom: 3rem;
-  text-align: center;
-}
-
-a {
-  color: var(--text-color);
-  text-decoration: none;
-
-  &:not(.icon) {
-    border-bottom: 1px dashed rgba(0, 0, 0, 0.333);
-  }
-
-  &:hover {
-    transition: all .3s;
-    color: var(--hover-color);
-  }
-
-  &.icon {
-    fill: var(--text-secondary-color);
-    padding: 9px;
-  }
-
-  &.icon:hover {
-    fill: var(--hover-color);
-  }
-}
-
-#app {
-  background: var(--app-bg);
-  box-sizing: border-box;
-  max-width: 840px;
-  padding: 2rem 3.5rem;
-  margin: 2rem auto;
-}
-
-.text-justify {
-  text-align: justify;
-}
-
-.text-muted {
-  color: var(--text-secondary-color);
-}
-
-.font-small {
-  font-size: 90%;
-}
-
-.ml-xsmall {
-  margin-left: 0.3rem;
-}
-
-.mt-xsmall {
-  margin-top: 0.3rem;
-}
-
-.mt-small {
-  margin-top: 0.8rem;
-}
-
-.ml-small {
-  margin-left: 0.8rem;
-}
-
-p.block {
-  margin-top: 0;
-  margin-bottom: 0;
-
-  &:not(:last-child) {
-    margin-bottom: 1.5rem;
-  }
-}
-
-div.block:not(:last-child) {
-  margin-bottom: 2.5rem;
-}
-
-small,
-.small {
-  font-size: 90%;
-}
-
-.strong {
-  font-weight: bold;
-}
-
-.clear-margin {
+h3,
+ul,
+dl,
+dd {
   margin: 0;
 }
 
 ul {
-  list-style-type: none;
-  font-size: .925rem;
-
-  li {
-    border-bottom: 1px dashed #ddd;
-    padding-right: 0.8rem;
-    line-height: 2rem;
-
-    &:first-child {
-      color: var(--text-secondary-color);
-      border-bottom: 0;
-      padding-bottom: 0.8rem;
-    }
-  }
+  padding: 0;
+  list-style: none;
 }
 
-.social-menu {
-  text-align: right;
-  position: absolute;
-  right: 0;
-  top: 0;
+a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-underline-offset: 0.2em;
 }
 
-h1 span.main {
-  background-image: linear-gradient(to right, #656cc3 0%, #5687cf 40%, #5598d3 75%, #5ea4cd 60%);
-  background-clip: text;
-  color: transparent;
+a:hover {
+  color: var(--accent);
 }
 
-// Table
-@media only screen and (max-width: 920px) {
-  body {
-    background: var(--app-bg)
-  }
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 2px;
 }
 
-// Mobile
-@media only screen and (max-width: 720px) {
-  #app {
-    padding: 2rem 1.5rem 1.5rem 1.5rem;
-  }
-
-  #title {
-    margin-top: 0;
-  }
-
-  #title,
-  .social-menu {
-    text-align: center;
-  }
-
-  .social-menu {
-    position: initial;
-  }
+.label,
+.when,
+.tile dt,
+footer {
+  color: var(--muted);
+  font: 500 0.6875rem/1.6 var(--font-label);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
 }
 
-@font-face {
-  font-family: 'Source Sans Pro';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url(assets/fonts/SourceSansPro-Regular.woff2) format('woff2');
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space);
+  max-width: 76rem;
+  margin: 0 auto;
+  padding: var(--gap) max(var(--gap), 1rem) 2rem;
 }
 
-@font-face {
-  font-family: 'Source Sans Pro';
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-  src: url(assets/fonts/SourceSansPro-SemiBold.woff2) format('woff2');
+.panel {
+  padding: 1.5rem;
+  background: var(--panel);
+  border-radius: var(--radius);
 }
 
-.print-show { display: hidden; }
+@page {
+  size: A4;
+  margin: 13mm 15mm;
+}
+
 @media print {
-  .print-hide { display: none; }
-  .print-show { display: block; }
+  :root {
+    --ground: #fff;
+    --panel: #fff;
+    --ink: #000;
+    --muted: #444;
+    --rule: #ccc;
+    --accent: #000;
+  }
+
+  body {
+    font-size: 9pt;
+    line-height: 1.4;
+  }
+
+  a {
+    text-decoration: none;
+  }
+
+  .page {
+    display: flex;
+    gap: 0;
+    max-width: none;
+    padding: 0;
+  }
+
+  .panel {
+    padding: 0;
+    border-radius: 0;
+  }
+
+  /* Component rules such as .feature { display: flex } load later at equal specificity. */
+  .print-hide {
+    display: none !important;
+  }
 }
 </style>

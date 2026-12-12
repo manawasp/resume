@@ -3,6 +3,7 @@
     {
       "title": "About",
       "type": "text",
+      "statement": "A product engineer who also builds the tools.",
       "value": [
         "I'm Clovis, a product engineer in Paris. Since 2016 I have worked at Numberly, where I own the authentication domain, design architecture, define quality processes and manage a team. Outside work I build developer tools: I wrote geirs, an open-source OpenAPI client generator in Rust, and I am working on Astr, a connected knowledge tool for humans and agents.",
         "Outside tech, I like running, swimming, hiking and travelling. During my master's I spent a year on exchange in China, which got me interested in the culture and in learning Chinese."
@@ -11,6 +12,7 @@
     {
       "title": "Stack",
       "type": "table",
+      "statement": "Python and Go at work, Rust on the side.",
       "value": [
         {
           "header": "Languages",
@@ -19,6 +21,14 @@
             "Go",
             "TypeScript",
             "Rust"
+          ]
+        },
+        {
+          "header": "Frameworks",
+          "rows": [
+            "Vue",
+            "FastAPI",
+            "Flutter"
           ]
         },
         {
@@ -31,23 +41,6 @@
           ]
         },
         {
-          "header": "Interests",
-          "rows": [
-            "Product development",
-            "Code quality",
-            "Architecture",
-            "Data visualization"
-          ]
-        },
-        {
-          "header": "Framework",
-          "rows": [
-            "Vue",
-            "FastAPI",
-            "Flutter"
-          ]
-        },
-        {
           "header": "Operations",
           "rows": [
             "Kubernetes",
@@ -56,18 +49,30 @@
           ]
         },
         {
-          "header": "Extra",
+          "header": "Interests",
           "rows": [
-            "Team management",
-            "Collaboration",
-            "Communication"
+            "Maintainability",
+            "Architecture",
+            "LLMs and agents",
+            "Data visualization"
           ]
         }
       ]
     },
     {
-      "title": "Work Experience",
+      "title": "Geirs",
+      "type": "feature",
+      "label": "Open source · Rust",
+      "url": "https://github.com/geirs-dev/geirs",
+      "description": "OpenAPI 3.0/3.1 client generator. Typed clients for seven languages, no runtime dependency.",
+      "pattern": "plus",
+      "align": "left",
+      "class": "print-hide"
+    },
+    {
+      "title": "Work",
       "type": "block",
+      "statement": "Ten years building SaaS products.",
       "value": [
         {
           "title": "Numberly",
@@ -102,8 +107,18 @@
       ]
     },
     {
+      "title": "Astr",
+      "type": "feature",
+      "label": "Personal project · In progress",
+      "url": "https://github.com/astrhq",
+      "description": "Connected knowledge for humans and agents.",
+      "pattern": "rings",
+      "align": "right",
+      "class": "print-hide"
+    },
+    {
       "title": "Projects",
-      "type": "block",
+      "type": "compact",
       "value": [
         {
           "title": "geirs",
@@ -123,7 +138,7 @@
     },
     {
       "title": "Education",
-      "type": "block",
+      "type": "compact",
       "value": [
         {
           "title": "MSc Computer Science",
@@ -141,7 +156,7 @@
     },
     {
       "title": "Languages",
-      "type": "block",
+      "type": "compact",
       "value": [
         {
           "title": "French",
@@ -158,18 +173,10 @@
       ]
     },
     {
-      "title": "Inspiring books",
-      "type": "block",
+      "title": "Reading",
+      "type": "compact",
       "class": "print-hide",
       "value": [
-        {
-          "title": "The Software Craftsman",
-          "extra": "by Sandro Mancuso"
-        },
-        {
-          "title": "Clean Architecture",
-          "extra": "by Robert C. Martin"
-        },
         {
           "title": "The Staff Engineer's Path",
           "extra": "by Tanya Reilly"
@@ -179,24 +186,8 @@
           "extra": "by Matthew Skelton"
         },
         {
-          "title": "Extreme Programming Explained",
-          "extra": "by Kent Beck"
-        },
-        {
-          "title": "Building Event-Driven Microservices",
-          "extra": "by Adam Bellemare"
-        },
-        {
           "title": "Software Architecture: the Hard Parts",
           "extra": "by Neal Ford, Mark Richards, Pramod Sadalage, Zhamak Dehghani"
-        },
-        {
-          "title": "100 Things Every Designer Needs to Know About People",
-          "extra": "by Susan M. Weinschenk"
-        },
-        {
-          "title": "The Phoenix Project",
-          "extra": "by Gene Kim, Kevin Behr, George Spafford"
         }
       ]
     }
