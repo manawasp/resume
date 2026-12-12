@@ -4,13 +4,17 @@ const runtimeConfig = useRuntimeConfig()
 
 <template>
   <footer>
-    <div>
-      <a href="/clovis-kyndt-cv-en.pdf" download class="no-underline">
-        Download PDF
-      </a>
-    </div>
-    <div class="mt-xsmall text-muted">
-      <small>Last updated on {{ runtimeConfig.public.BUILD_TIME }}</small>
-    </div>
+    <span>Last updated on {{ runtimeConfig.public.BUILD_TIME }}</span>
+    <a href="/clovis-kyndt-cv-en.pdf" download>Download PDF</a>
   </footer>
 </template>
+
+<style>
+footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem 2rem;
+  padding: 0.75rem 1rem 0;
+}
+</style>

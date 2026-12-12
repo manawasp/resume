@@ -1,7 +1,7 @@
 <template>
-  <div id="app">
+  <div class="page">
     <Header />
     <slot />
+    <Footer class="print-hide" />
   </div>
-  <Footer class="print-hide" />
 </template>
