@@ -49,4 +49,24 @@ h2 {
   letter-spacing: -0.015em;
   text-wrap: balance;
 }
+
+@media print {
+  .section {
+    gap: 8pt;
+    margin-top: 12pt;
+    padding-top: 10pt;
+    border-top: 0.5pt solid var(--ink);
+  }
+
+  .lede {
+    gap: 2pt;
+    break-after: avoid;
+  }
+
+  h2 {
+    max-width: none;
+    font-size: 15pt;
+    line-height: 1.2;
+  }
+}
 </style>

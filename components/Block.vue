@@ -101,13 +101,54 @@ const props = withDefaults(defineProps<Props>(), {})
 @media (max-width: 560px) {
   .job {
     grid-template-columns: minmax(0, 1fr);
+    gap: 0.4rem;
+    padding: 1.5rem 0;
+  }
+
+  .when {
+    padding-top: 0;
+  }
+
+  .job h3 {
+    font-size: 1.3125rem;
   }
 }
 
 @media print {
   .job {
-    padding: 0.3rem 0;
+    grid-template-columns: 40mm minmax(0, 1fr);
+    gap: 0 12pt;
+    padding: 8pt 0;
     break-inside: avoid;
+  }
+
+  .job:last-child {
+    padding-bottom: 0;
+  }
+
+  .when {
+    padding-top: 2pt;
+    font-size: 7pt;
+    letter-spacing: 0;
+  }
+
+  .what {
+    gap: 4pt;
+    max-width: none;
+  }
+
+  .job h3 {
+    font-size: 13pt;
+  }
+
+  .job h3 span {
+    margin-top: 1pt;
+    font-size: 9.5pt;
+  }
+
+  .job ul {
+    gap: 2pt;
+    padding-left: 12pt;
   }
 }
 </style>

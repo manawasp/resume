@@ -121,6 +121,17 @@ onBeforeUnmount(() => stop())
   color: var(--muted);
 }
 
+@media (max-width: 560px) {
+  .feature {
+    min-height: 12rem;
+    padding: 1.25rem;
+  }
+
+  .feature canvas {
+    opacity: 0.5;
+  }
+}
+
 .feature-right {
   align-items: flex-end;
   text-align: right;

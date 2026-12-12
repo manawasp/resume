@@ -49,10 +49,27 @@ const props = withDefaults(defineProps<Props>(), {})
   }
 }
 
+@media (max-width: 360px) {
+  .tiles {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
 @media print {
+  .tiles {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 0 10pt;
+  }
+
   .tile {
-    padding: 0.3rem 0;
+    gap: 3pt;
+    padding: 0;
+    border-radius: 0;
     break-inside: avoid;
+  }
+
+  .tile ul {
+    gap: 0;
   }
 }
 </style>

@@ -80,6 +80,7 @@ onBeforeUnmount(() => observer?.disconnect())
   margin-top: 1rem;
   padding: 0.8rem 0.25rem 0.7rem;
   background: var(--ground);
+  --tag-size: 1.375rem;
 }
 
 /* The margin makes up for the height lost when the two lines become one, so the page does not jump. */
@@ -88,7 +89,7 @@ onBeforeUnmount(() => observer?.disconnect())
   flex-wrap: wrap;
   align-items: baseline;
   gap: 0 0.75rem;
-  margin-bottom: 1.82rem;
+  margin-bottom: calc(0.1rem + var(--tag-size) * 1.25);
 }
 
 h1 {
@@ -98,7 +99,7 @@ h1 {
 
 .tag {
   color: var(--muted);
-  font: 500 1.375rem/1.25 var(--font-display);
+  font: 500 var(--tag-size)/1.25 var(--font-display);
 }
 
 .orgs {
@@ -106,9 +107,57 @@ h1 {
   padding: 0 0.25rem 0.75rem;
 }
 
-@media print {
+@media (max-width: 560px) {
   .top {
-    padding: 0;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .contact {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .contact a {
+    display: inline-block;
+    padding: 0.2rem 0;
+    overflow-wrap: anywhere;
+  }
+
+  .head {
+    --tag-size: clamp(0.875rem, 4.2vw, 1.125rem);
+  }
+
+  .head.stuck {
+    flex-wrap: nowrap;
+    gap: 0 0.5rem;
+  }
+
+  h1,
+  .tag {
+    white-space: nowrap;
+  }
+
+  h1 {
+    font-size: clamp(1.125rem, 5.6vw, 1.5rem);
+  }
+}
+
+@media print {
+  .head {
+    order: -3;
+  }
+
+  .orgs {
+    order: -2;
+  }
+
+  .top {
+    order: -1;
+  }
+
+  .mark {
+    display: none;
   }
 
   .head,
@@ -116,16 +165,28 @@ h1 {
     position: static;
     flex-direction: column;
     margin: 0;
-    padding: 0 0 0.3rem;
+    padding: 0;
+    --tag-size: 13pt;
   }
 
   h1 {
-    font-size: 26pt;
+    font-size: 30pt;
+    line-height: 1.1;
   }
 
   .orgs {
-    margin-top: 0;
-    padding: 0 0 0.6rem;
+    margin: 4pt 0 0;
+    padding: 0;
+  }
+
+  .top {
+    padding: 8pt 0 0;
+  }
+
+  .contact {
+    gap: 0 16pt;
+    color: var(--ink);
+    font-size: 8.5pt;
   }
 }
 </style>

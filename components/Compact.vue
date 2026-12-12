@@ -67,6 +67,44 @@ function detail(item: any) {
 @media (max-width: 560px) {
   .more {
     grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
+    padding: 1.5rem 1.25rem;
+  }
+}
+
+@media print {
+  .more {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12pt 24pt;
+    margin-top: 12pt;
+    padding: 10pt 0 0;
+    border-top: 0.5pt solid var(--ink);
+    break-inside: avoid;
+  }
+
+  .more > div {
+    gap: 5pt;
+    break-inside: avoid;
+  }
+
+  /* Reading is flagged print-hide in the data but belongs on the printed page. */
+  .more > .print-hide {
+    display: flex !important;
+  }
+
+  .more ul {
+    gap: 6pt;
+  }
+
+  .more li {
+    font-size: 10pt;
+    break-inside: avoid;
+  }
+
+  .more .sub {
+    margin-top: 1pt;
+    font-size: 9pt;
+    line-height: 1.4;
   }
 }
 </style>

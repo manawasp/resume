@@ -22,4 +22,11 @@ const props = withDefaults(defineProps<Props>(), {})
   max-width: 40rem;
   color: var(--muted);
 }
+
+@media print {
+  .copy {
+    gap: 5pt;
+    max-width: none;
+  }
+}
 </style>
